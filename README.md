@@ -16,6 +16,7 @@ I like turning slow, manual processes into fast, reliable ones. At work I automa
 |---|---|---|
 | [**The Economics of Electric Vehicles**](https://github.com/momonasr27/ev-economics-thesis) | Data analysis based on my bachelor's thesis: EV cost structure, lithium supply chain, adoption in Europe, charging-market forecast | Python, pandas, matplotlib, Jupyter |
 | [**Operational Excellence at Nobilia**](https://github.com/momonasr27/nobilia-production-system-analysis) | Production system analysis of a German kitchen manufacturer: value chain, decoupling point, Lean waste, KPI design and improvement scenarios with sensitivity analysis | Python, pandas, matplotlib |
+| [**MediPharm: Backorder Prediction & VMI Evaluation**](https://github.com/momonasr27/Medipharm-supply-chain-anlytics) | Pharmaceutical wholesaler case: machine-learning rule for expediting (saves ~€67k/year, halves workload) and causal evaluation of Vendor-Managed Inventory (difference-in-differences, matching) | Python, pandas, scikit-learn, statsmodels |
 
 *More projects from my master's courses coming soon.*
 
