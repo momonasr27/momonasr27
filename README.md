@@ -36,6 +36,7 @@ I like turning slow, manual processes into fast, reliable ones. At work I automa
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![gurobipy](https://img.shields.io/badge/gurobipy-EE3524?style=flat)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat&logo=make&logoColor=white)
 
